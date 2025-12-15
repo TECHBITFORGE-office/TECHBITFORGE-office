@@ -36,11 +36,6 @@ Focused on performance, reliability, and real-world deployment.
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Techbitforge&show_icons=true)
-
----
 
 ## 📫 Contact
 
@@ -49,5 +44,11 @@ Focused on performance, reliability, and real-world deployment.
 - LinkedIn: https://linkedin.com/in/techbitforge
 
 ---
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-black?logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi)
+
 
 ⭐ Always learning. Always building.
